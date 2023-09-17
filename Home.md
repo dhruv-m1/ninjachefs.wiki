@@ -7,3 +7,5 @@ Feel free to use any of the recipes below to test the application or write your 
 * [Bread Butter Jam Sandwich](https://github.com/dhruv-tech/ninjachefs/wiki/Bread-Butter-Jam-Sandwich-%E2%80%90-Sample-Recipe)
 * [Homemade Garlic Bread](https://github.com/dhruv-tech/ninjachefs/wiki/Garlic-Bread-%E2%80%90-Sample-Recipe)
 * [Fluffy Maple Buttermilk Pancakes](https://github.com/dhruv-tech/ninjachefs/wiki/Fluffy-Maple-Buttermilk-Pancakes-%E2%80%90-Sample-Recipe)
+
+*Tip: On Windows, you can use the `ctrl+c` and `win+v` combination for copy-pasting multiple steps together*
