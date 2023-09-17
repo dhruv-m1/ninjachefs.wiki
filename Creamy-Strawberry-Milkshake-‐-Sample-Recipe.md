@@ -1,0 +1,11 @@
+### Creamy Strawberry Milkshake
+
+**Cooking Time (mins):** 10
+
+**Steps**
+
+* Place frozen strawberries and about ¾ cup milk in a blender and blend until strawberries are smooth.
+* Add remaining ¼ cup milk and ice cream and blend until combined. Add more milk, if needed, to thin the milkshake to your desired consistency.
+* Pour into glasses and top with whipped cream and a fresh strawberry for garnish.
+
+
