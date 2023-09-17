@@ -10,4 +10,6 @@
 * Bake in the preheated oven until bread is crispy and heated through, 25 to 30 minutes.
 
 
-Image upload not required
+
+
+*Image upload not required*
