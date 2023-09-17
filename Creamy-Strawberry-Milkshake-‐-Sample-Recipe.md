@@ -8,4 +8,5 @@
 * Add remaining ¼ cup milk and ice cream and blend until combined. Add more milk, if needed, to thin the milkshake to your desired consistency.
 * Pour into glasses and top with whipped cream and a fresh strawberry for garnish.
 
+** Recipe sourced from allrecipes.com
 
