@@ -11,5 +11,4 @@
 
 
 
-
-*Image upload not required*
+** Recipe sourced from allrecipes.com
