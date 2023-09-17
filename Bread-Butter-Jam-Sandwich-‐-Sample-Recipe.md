@@ -11,5 +11,5 @@
 * You can cut and serve as such OR toast it. For this, apply butter on a hot pan or skillet.
 * Toast the bread butter jam both the sides and serve hot!
 
-** recipe sourced from chitrasfoodbook.com
+** recipe sourced from [chitrasfoodbook.com](https://www.chitrasfoodbook.com/2020/06/bread-butter-jam-toast-sandwich-recipe.html)
 
