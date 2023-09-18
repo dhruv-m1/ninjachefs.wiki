@@ -10,3 +10,5 @@
 
 ** Recipe sourced from [delish.com](https://www.delish.com/cooking/recipe-ideas/a36342542/how-to-make-a-strawberry-milkshake/)
 
+*Tip: Use split-screen windows for a quick and easy copy-paste*
+
