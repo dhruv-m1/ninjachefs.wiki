@@ -13,3 +13,5 @@
 
 ** recipe sourced from [chitrasfoodbook.com](https://www.chitrasfoodbook.com/2020/06/bread-butter-jam-toast-sandwich-recipe.html)
 
+*Tip: Use split-screen windows for a quick and easy copy-paste*
+
