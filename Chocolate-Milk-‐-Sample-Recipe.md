@@ -4,7 +4,7 @@
 
 **Steps**
 
-* Add coco powder to a cup
+* Add cocoa powder to a cup
 * Add cold or hot milk
 * Stir and serve.
 
