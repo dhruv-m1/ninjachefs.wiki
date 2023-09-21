@@ -8,4 +8,4 @@
 * Add cold or hot milk
 * Stir and serve.
 
-*Tip: Use split-screen windows for a quick and easy copy-paste*
+💡*Tip: Use split-screen windows for a quick and easy copy-paste*
