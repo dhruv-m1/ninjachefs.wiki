@@ -1,4 +1,4 @@
-### Homemade Garlic Bread
+**Homemade Garlic Bread**
 
 **Cooking Time (mins):** 35
 
