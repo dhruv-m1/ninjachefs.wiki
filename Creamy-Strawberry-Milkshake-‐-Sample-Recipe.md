@@ -1,4 +1,4 @@
-### Creamy Strawberry Milkshake
+**Creamy Strawberry Milkshake**
 
 **Cooking Time (mins):** 10
 
