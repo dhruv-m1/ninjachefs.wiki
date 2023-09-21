@@ -16,7 +16,9 @@
 
 * Flip with a spatula and cook until browned on the other side, 2 to 3 minutes. Repeat with remaining batter.
 
-*Tip: Use split-screen windows for a quick and easy copy-paste*
+...
+
+Tip: Use split-screen windows for a quick and easy copy-paste
 
 ** Recipe sourced from [allrecipes.com](https://www.allrecipes.com/recipe/283127/fluffy-maple-buttermilk-pancakes/)
 
