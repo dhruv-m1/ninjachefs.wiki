@@ -1,4 +1,4 @@
-### Fluffy Maple Buttermilk Pancakes
+**Fluffy Maple Buttermilk Pancakes**
 
 **Cooking Time (mins):** 20
 
@@ -15,8 +15,6 @@
 * Pour 1/4 cupfuls of batter onto the skillet and cook until bubbles appear on the surface, 3 to 4 minutes.
 
 * Flip with a spatula and cook until browned on the other side, 2 to 3 minutes. Repeat with remaining batter.
-
-...
 
 Tip: Use split-screen windows for a quick and easy copy-paste
 
